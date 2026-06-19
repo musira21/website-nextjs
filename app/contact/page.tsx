@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import ContactInfo from "@/components/contact/ContactInfo";
-import PageSection from "@/components/layout/PageSection";
+import ContactSection from "@/components/contact/ContactSection";
 import { pageMetadata } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -9,9 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  return (
-    <PageSection title="Contact">
-      <ContactInfo />
-    </PageSection>
-  );
+  return <ContactSection />;
 }

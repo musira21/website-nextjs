@@ -1,0 +1,312 @@
+.contact-intro {
+  padding: 3.5rem 0 3rem;
+  background:
+    radial-gradient(circle at top left, rgba(0, 113, 227, 0.08), transparent 42%),
+    linear-gradient(180deg, rgba(245, 245, 247, 0.75), var(--bs-body-bg));
+  border-bottom: 1px solid rgba(17, 17, 17, 0.06);
+}
+
+.contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(0, 113, 227, 0.08);
+  color: var(--site-cta);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.contact-title {
+  margin-bottom: 0.85rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--site-primary);
+}
+
+.contact-headline {
+  margin-bottom: 1rem;
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--site-primary);
+}
+
+.contact-summary {
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+  color: var(--bs-secondary-color);
+}
+
+.contact-primary-cta {
+  --bs-btn-bg: var(--site-cta);
+  --bs-btn-border-color: var(--site-cta);
+  --bs-btn-hover-bg: #005bb5;
+  --bs-btn-hover-border-color: #005bb5;
+}
+
+.contact-response-note {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  color: var(--bs-secondary-color);
+}
+
+.contact-channel-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.contact-channel-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: start;
+  padding: 1.15rem 1.25rem;
+  border-radius: 1.15rem;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  box-shadow: 0 10px 28px rgba(17, 17, 17, 0.04);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-channel-card:not(.is-static):hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 113, 227, 0.22);
+  box-shadow: 0 16px 36px rgba(17, 17, 17, 0.08);
+}
+
+.contact-channel-card.is-static {
+  grid-template-columns: auto 1fr;
+}
+
+.contact-channel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.85rem;
+  font-size: 1.15rem;
+}
+
+.contact-channel-card--email .contact-channel-icon {
+  background: rgba(0, 113, 227, 0.1);
+  color: var(--site-cta);
+}
+
+.contact-channel-card--github .contact-channel-icon {
+  background: rgba(17, 17, 17, 0.08);
+  color: var(--site-primary);
+}
+
+.contact-channel-card--linkedin .contact-channel-icon {
+  background: rgba(10, 102, 194, 0.12);
+  color: #0a66c2;
+}
+
+.contact-channel-label {
+  margin-bottom: 0.15rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+}
+
+.contact-channel-display {
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.contact-channel-description {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--bs-secondary-color);
+}
+
+.contact-channel-arrow {
+  color: var(--site-cta);
+  font-size: 1.1rem;
+  padding-top: 0.15rem;
+}
+
+.contact-engagement {
+  padding: 3.5rem 0;
+}
+
+.contact-engagement-title {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.contact-engagement-lead {
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+  color: var(--bs-secondary-color);
+}
+
+.contact-quick-links-label {
+  margin-bottom: 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+}
+
+.contact-quick-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(245, 245, 247, 0.95);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.contact-quick-link:hover {
+  border-color: rgba(0, 113, 227, 0.25);
+  color: var(--site-cta);
+}
+
+.contact-topic-card {
+  height: 100%;
+  padding: 1.35rem;
+  border-radius: 1.15rem;
+  background: var(--bs-body-bg);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.contact-topic-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 1rem;
+  border-radius: 0.85rem;
+  background: rgba(0, 113, 227, 0.1);
+  color: var(--site-cta);
+  font-size: 1.15rem;
+}
+
+.contact-topic-title {
+  margin-bottom: 0.55rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.contact-topic-text {
+  margin-bottom: 0;
+  line-height: 1.65;
+  color: var(--bs-secondary-color);
+}
+
+.contact-closing {
+  padding: 0 0 4rem;
+}
+
+.contact-closing-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  border-radius: 1.35rem;
+  background: var(--site-primary);
+  color: #fff;
+}
+
+.contact-closing-eyebrow {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-closing-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.contact-closing-text {
+  max-width: 38rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.contact-closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.contact-closing-actions .btn-outline-dark {
+  --bs-btn-color: #fff;
+  --bs-btn-border-color: rgba(255, 255, 255, 0.35);
+  --bs-btn-hover-bg: rgba(255, 255, 255, 0.12);
+  --bs-btn-hover-border-color: rgba(255, 255, 255, 0.5);
+  --bs-btn-hover-color: #fff;
+}
+
+@media (min-width: 992px) {
+  .contact-closing-panel {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 575px) {
+  .contact-primary-cta,
+  .contact-closing-actions .btn {
+    width: 100%;
+  }
+}
+
+[data-bs-theme="dark"] .contact-intro {
+  background:
+    radial-gradient(circle at top left, rgba(0, 113, 227, 0.12), transparent 42%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), var(--bs-body-bg));
+}
+
+[data-bs-theme="dark"] .contact-channel-card,
+[data-bs-theme="dark"] .contact-topic-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .contact-quick-link {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .contact-title,
+[data-bs-theme="dark"] .contact-headline {
+  color: var(--bs-body-color);
+}

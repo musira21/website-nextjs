@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import ExpertiseGrid from "@/components/expertise/ExpertiseGrid";
-import PageSection from "@/components/layout/PageSection";
+import ExpertiseSection from "@/components/expertise/ExpertiseSection";
 import { pageMetadata } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -9,9 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function ExpertisePage() {
-  return (
-    <PageSection title="Expertise">
-      <ExpertiseGrid />
-    </PageSection>
-  );
+  return <ExpertiseSection />;
 }

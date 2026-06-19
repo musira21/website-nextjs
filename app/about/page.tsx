@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import StatsCounter from "@/components/about/StatsCounter";
-import PageSection from "@/components/layout/PageSection";
+import AboutSection from "@/components/about/AboutSection";
 import { pageMetadata } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -9,9 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  return (
-    <PageSection title="About">
-      <StatsCounter />
-    </PageSection>
-  );
+  return <AboutSection />;
 }
