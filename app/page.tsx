@@ -1,65 +1,77 @@
 import Image from "next/image";
+import { Button, Container, Stack } from "react-bootstrap";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <div className="d-flex flex-column flex-grow-1 align-items-center justify-content-center bg-body-secondary min-vh-100">
+      <Container
+        as="main"
+        className="d-flex flex-column flex-grow-1 align-items-center justify-content-between py-5 px-4 bg-body text-center text-sm-start"
+        style={{ maxWidth: "48rem" }}
+      >
         <Image
-          className="dark:invert"
           src="/next.svg"
           alt="Next.js logo"
           width={100}
           height={20}
           priority
+          className="mb-4"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
+        <Stack gap={4} className="align-items-center align-items-sm-start mb-4">
+          <h1 className="fs-2 fw-semibold mb-0" style={{ maxWidth: "20rem" }}>
             To get started, edit the page.tsx file.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
+          <p className="fs-5 text-body-secondary mb-0" style={{ maxWidth: "28rem" }}>
             Looking for a starting point or more instructions? Head over to{" "}
             <a
               href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              className="fw-medium link-body-emphasis"
             >
               Templates
             </a>{" "}
             or the{" "}
             <a
               href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              className="fw-medium link-body-emphasis"
             >
               Learning
             </a>{" "}
             center.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
+        </Stack>
+        <Stack
+          direction="horizontal"
+          gap={3}
+          className="flex-column flex-sm-row w-100 justify-content-center justify-content-sm-start"
+        >
+          <Button
+            variant="dark"
             href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
             target="_blank"
             rel="noopener noreferrer"
+            className="rounded-pill d-inline-flex align-items-center justify-content-center gap-2 px-4"
+            style={{ minHeight: "3rem" }}
           >
             <Image
-              className="dark:invert"
               src="/vercel.svg"
               alt="Vercel logomark"
               width={16}
               height={16}
             />
             Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
+          </Button>
+          <Button
+            variant="outline-secondary"
             href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
             target="_blank"
             rel="noopener noreferrer"
+            className="rounded-pill px-4"
+            style={{ minHeight: "3rem" }}
           >
             Documentation
-          </a>
-        </div>
-      </main>
+          </Button>
+        </Stack>
+      </Container>
     </div>
   );
 }
