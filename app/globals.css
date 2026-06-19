@@ -1,3 +1,13 @@
+:root {
+  --site-primary: #111111;
+  --site-accent: #f5f5f7;
+  --site-cta: #0071e3;
+}
+
 body {
   font-family: var(--font-geist-sans), var(--bs-font-sans-serif);
+}
+
+main {
+  background-color: var(--bs-body-bg);
 }
